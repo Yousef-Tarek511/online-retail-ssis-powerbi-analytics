@@ -238,13 +238,4 @@ OnlineRetail-DW-BI-Solution/
 
 ---
 
-## Team & Contributions
 
-**Helwan National University — Faculty of Computers and Information Technology (Level 3)**
-
-| Student Name | Role & Contribution |
-| :--- | :--- |
-| **Yousef Tarek El-Sayed Suleiman** | Star Schema Data Warehouse Design, SSIS ETL Pipeline, Power BI Semantic Model (15 DAX Measures), 4-Page Dashboard & What-If Simulator |
-| *[Teammate Name 2]* | *[Contribution]* |
-| *[Teammate Name 3]* | *[Contribution]* |
-| *[Teammate Name 4]* | *[Contribution]* |
