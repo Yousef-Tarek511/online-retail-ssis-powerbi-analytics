@@ -1,11 +1,11 @@
-# 🏬 Online Retail II — End-to-End Data Warehouse & BI Solution
+# Online Retail II — End-to-End Data Warehouse & BI Solution
 
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-Star%20Schema%20DW-CC2927?logo=microsoftsqlserver&logoColor=white)
 ![SSIS](https://img.shields.io/badge/SSIS-Automated%20ETL%20Pipeline-5C2D91?logo=visualstudio&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-4--Page%20Dashboard-F2C811?logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-15%20Measures%20%26%202%20Columns-0078D4)
 ![Data Volume](https://img.shields.io/badge/Records%20Processed-1%2C067%2C371%20Rows-brightgreen)
-![Reconciliation](https://img.shields.io/badge/SQL%20vs.%20DAX%20Variance-%C2%A30.00%20(100%25%20Match)-success)
+![Reconciliation](https://img.shields.io/badge/SQL%20vs.%20DAX%20Variance-%C2%A30.00%20%28100%25%20Match%29-success)
 ![Bonus](https://img.shields.io/badge/Bonus-Interactive%20What--If%20Simulator-blueviolet)
 
 An end-to-end Business Intelligence and Data Warehousing solution developed for the **Data Management Course** at **Helwan National University — Faculty of Computers and Information Technology**.
@@ -14,21 +14,21 @@ This project transforms **1,067,371 raw multi-format retail transactions** into 
 
 ---
 
-## 📑 Table of Contents
-- [📌 Project Overview & Architecture](#-project-overview--architecture)
-- [📊 Datasets & Official Citations](#-datasets--official-citations)
-- [🏛️ Star Schema Data Warehouse Design](#️-star-schema-data-warehouse-design)
-- [⚙️ SSIS ETL Pipeline & Data Quality Governance](#️-ssis-etl-pipeline--data-quality-governance)
-- [📐 Power BI Semantic Model & DAX Engineering](#-power-bi-semantic-model--dax-engineering)
-- [📈 Interactive 4-Page Dashboard & Key Insights](#-interactive-4-page-dashboard--key-insights)
-- [✅ SQL Server vs. Power BI Validation Matrix](#-sql-server-vs-power-bi-validation-matrix)
-- [🗂️ Repository Structure](#️-repository-structure)
-- [🚀 Setup & Reproduction Guide](#-setup--reproduction-guide)
-- [👥 Team & Contributions](#-team--contributions)
+## Table of Contents
+- [Project Overview & Architecture](#project-overview--architecture)
+- [Datasets & Official Citations](#datasets--official-citations)
+- [Star Schema Data Warehouse Design](#star-schema-data-warehouse-design)
+- [SSIS ETL Pipeline & Data Quality Governance](#ssis-etl-pipeline--data-quality-governance)
+- [Power BI Semantic Model & DAX Engineering](#power-bi-semantic-model--dax-engineering)
+- [Interactive 4-Page Dashboard & Key Insights](#interactive-4-page-dashboard--key-insights)
+- [SQL Server vs. Power BI Validation Matrix](#sql-server-vs-power-bi-validation-matrix)
+- [Repository Structure](#repository-structure)
+- [Setup & Reproduction Guide](#setup--reproduction-guide)
+- [Team & Contributions](#team--contributions)
 
 ---
 
-## 📌 Project Overview & Architecture
+## Project Overview & Architecture
 
 Real-world retail logs rarely arrive in a single clean table. This solution ingests heterogeneous Excel and pipe-delimited flat files spanning two fiscal years (`2009–2011`), enriches geographic attributes against international ISO standards, isolates malformed records into an error quarantine table, logs execution telemetry, and delivers executive analytics with **zero row loss** and **£0.00 variance** between SQL Server and Power BI.
 
@@ -64,7 +64,7 @@ Real-world retail logs rarely arrive in a single clean table. This solution inge
 
 ---
 
-## 📊 Datasets & Official Citations
+## Datasets & Official Citations
 
 ### Primary & Reference Sources
 | Dataset | Format | Records | Source & Citation |
@@ -74,7 +74,7 @@ Real-world retail logs rarely arrive in a single clean table. This solution inge
 
 ---
 
-## 🏛️ Star Schema Data Warehouse Design
+## Star Schema Data Warehouse Design
 
 The `OnlineRetail_DW` database implements a classic **Star Schema** anchored at the invoice line-item grain in `dbo.Fact_Sales`, surrounded by four conformed dimensions and three staging/audit governance tables:
 
@@ -96,7 +96,7 @@ The `OnlineRetail_DW` database implements a classic **Star Schema** anchored at 
 
 ---
 
-## ⚙️ SSIS ETL Pipeline & Data Quality Governance
+## SSIS ETL Pipeline & Data Quality Governance
 
 The SSIS solution (`OnlineRetail_Master_ETL.dtsx`) orchestrates staging, dimension loading, fact loading with error routing, and audit reconciliation using **all 10 mandatory SSIS components**:
 
@@ -122,7 +122,7 @@ The SSIS solution (`OnlineRetail_Master_ETL.dtsx`) orchestrates staging, dimensi
 
 ---
 
-## 📐 Power BI Semantic Model & DAX Engineering
+## Power BI Semantic Model & DAX Engineering
 
 All relationships in Power BI follow a strict **Star Schema (`1:*`, single-direction filtering)** with measures organized inside a dedicated `_Measures` table (**15 DAX Measures** + **2 Calculated Columns**):
 
@@ -148,7 +148,7 @@ All relationships in Power BI follow a strict **Star Schema (`1:*`, single-direc
 
 ---
 
-## 📈 Interactive 4-Page Dashboard & Key Insights
+## Interactive 4-Page Dashboard & Key Insights
 
 ### Key Business Findings
 - **Seasonal Revenue Peak:** Monthly revenue surges sharply in **Q4 (September–November)** ahead of holiday demand, peaking in **November 2011** (`£1.49M` Gross Sales / `£1.44M` Net Revenue).
@@ -159,13 +159,13 @@ All relationships in Power BI follow a strict **Star Schema (`1:*`, single-direc
 ### Report Pages Walkthrough
 | Page 1: `Sales Overview` | Page 2: `Geographic Analysis` |
 | :---: | :---: |
-| <img src="docs/page1_sales_overview.png" alt="Sales Overview" width="100%"/> | <img src="docs/page2_geographic_analysis.png" alt="Geographic Analysis" width="100%"/> |
+| ![Sales Overview](docs/page1_sales_overview.png) | ![Geographic Analysis](docs/page2_geographic_analysis.png) |
 | **Page 3: `Products & Customers`** | **Page 4: `What-If Analysis` (Bonus)** |
-| <img src="docs/page3_products_customers.png" alt="Products & Customers" width="100%"/> | <img src="docs/page4_what_if_bonus.png" alt="What-If Analysis Bonus" width="100%"/> |
+| ![Products & Customers](docs/page3_products_customers.png) | ![What-If Analysis Bonus](docs/page4_what_if_bonus.png) |
 
 ---
 
-## ✅ SQL Server vs. Power BI Validation Matrix
+## SQL Server vs. Power BI Validation Matrix
 
 Every DAX measure, customer ranking, and ETL row count was verified directly against independent T-SQL queries executed on `OnlineRetail_DW`:
 
@@ -189,7 +189,7 @@ Every DAX measure, customer ranking, and ETL row count was verified directly aga
 
 ---
 
-## 🗂️ Repository Structure
+## Repository Structure
 
 ```text
 OnlineRetail-DW-BI-Solution/
@@ -218,7 +218,7 @@ OnlineRetail-DW-BI-Solution/
 
 ---
 
-## 🚀 Setup & Reproduction Guide
+## Setup & Reproduction Guide
 
 1. **Deploy the SQL Server Data Warehouse:**
    ```sql
@@ -238,13 +238,3 @@ OnlineRetail-DW-BI-Solution/
 
 ---
 
-## 👥 Team & Contributions
-
-**Helwan National University — Faculty of Computers and Information Technology (Level 3)**
-
-| Student Name | Role & Contribution |
-| :--- | :--- |
-| **Yousef Tarek El-Sayed Suleiman** | Star Schema Data Warehouse Design, SSIS ETL Pipeline, Power BI Semantic Model (15 DAX Measures), 4-Page Dashboard & What-If Simulator |
-| *[Teammate Name 2]* | *[Contribution]* |
-| *[Teammate Name 3]* | *[Contribution]* |
-| *[Teammate Name 4]* | *[Contribution]* |
