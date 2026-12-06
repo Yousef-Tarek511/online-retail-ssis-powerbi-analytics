@@ -1,4 +1,3 @@
-# online-retail-ssis-powerbi-analytics
 # 🏬 Online Retail II — End-to-End Data Warehouse & BI Solution
 
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-Star%20Schema%20DW-CC2927?logo=microsoftsqlserver&logoColor=white)
