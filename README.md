@@ -258,17 +258,3 @@ online-retail-ssis-powerbi-analytics/
    Open `04_PowerBI_Report/OnlineRetail_Sales_Dashboard.pbix`, confirm SQL Server settings under **Home → Transform data → Data source settings**, click **Refresh**, and explore all 4 pages.
 
 ---
-
-## Team 10 Members
-
-**Helwan National University — Faculty of Computers and Information Technology (Level 3 | Team ID: 10 | Idea 1)**
-
-| # | Full Name | Student ID | Role |
-| :---: | :--- | :---: | :--- |
-| 1 | يوسف طارق السيد سليمان | `931260001` | Team Leader |
-| 2 | عبدالرحمن خالد فايز عوض | `931260199` | Team Member |
-| 3 | أحمد ضياء الدين محمود | `931230078` | Team Member |
-| 4 | عبدالرحمن محمد محمد لبيب | `931260050` | Team Member |
-| 5 | عبدالرحمن محمود حمدي | `931251010` | Team Member |
-| 6 | ابراهيم زكريا ابراهيم ريان | `931230010` | Team Member |
-| 7 | أحمد إدريس مهتدي | `931240060` | Team Member |
