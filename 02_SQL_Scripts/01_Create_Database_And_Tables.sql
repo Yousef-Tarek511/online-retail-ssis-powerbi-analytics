@@ -3,13 +3,6 @@
 -- Project: Online Retail II Data Warehouse (SSIS + SQL Server + Power BI)
 -- ============================================================================
 
-IF DB_ID('OnlineRetail_DW') IS NOT NULL
-BEGIN
-    ALTER DATABASE OnlineRetail_DW SET SINGLE_USER WITH ROLLBACK IMMEDIATE;
-    DROP DATABASE OnlineRetail_DW;
-END
-GO
-
 CREATE DATABASE OnlineRetail_DW;
 GO
 
