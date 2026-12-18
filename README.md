@@ -12,7 +12,9 @@ An end-to-end Business Intelligence and Data Warehousing solution developed by *
 
 This project transforms **1,067,371 raw multi-format retail transactions** into a governed **SQL Server Star Schema (`OnlineRetail_DW`)** via a repeatable **SSIS ETL pipeline**, powering a **4-page interactive Power BI report** complete with **5 Power Query transformations**, **17 DAX measures (15 Core + 2 Bonus)**, **2 calculated columns**, **T-SQL reconciliation checks**, and a dual-parameter **What-If Scenario Simulator**.
 
-📄 **Full Technical Documentation & Cover Sheet:** [`OnlineRetail_DW_BI_Project_Documentation-1.pdf`](OnlineRetail_DW_BI_Project_Documentation-1.pdf)
+📄 **Full Technical Documentation & Cover Sheet:** [`OnlineRetail_DW_BI_Project_Documentation-1.pdf`](OnlineRetail_DW_BI_Project_Documentation-1.pdf)  
+📘 **Step-by-Step Power BI Guide (Arabic):** [`04_PowerBI_Report/PowerBI_Complete_StepByStep_Guide.pdf`](04_PowerBI_Report/PowerBI_Complete_StepByStep_Guide.pdf)  
+⚡ **Quick References:** [`DAX Measures`](docs/DAX_Measures_Reference.md) • [`Power Query M Steps`](docs/PowerQuery_M_Steps.md) • [`Defense Checklist`](docs/Defense_Checklist.md)
 
 ---
 
